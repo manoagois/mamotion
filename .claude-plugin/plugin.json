@@ -1,9 +1,9 @@
 {
-  "name": "human-motion-design",
+  "name": "mamotion",
   "description": "Faz motion de marca desenhado e animado em código: storyboard rebuscado primeiro, depois MP4 em 16:9, 9:16 ou nos dois, com página de entrega.",
   "version": "1.0.0",
   "author": { "name": "manoagois", "url": "https://github.com/manoagois" },
-  "repository": "https://github.com/manoagois/human-motion-design",
+  "repository": "https://github.com/manoagois/mamotion",
   "license": "MIT",
   "keywords": ["claude-code", "claude-skills", "motion-design", "motion", "animacao", "video", "storyboard", "portugues"]
 }

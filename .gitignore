@@ -1,6 +1,6 @@
 node_modules/
 .DS_Store
-human-output/
-skills/human-motion-design/exemplos-de-nivel/render/
-skills/human-motion-design/exemplos-de-nivel/filme/
-skills/human-motion-design/exemplos-de-nivel/quadros/
+mamotion-output/
+skills/mamotion/exemplos-de-nivel/render/
+skills/mamotion/exemplos-de-nivel/filme/
+skills/mamotion/exemplos-de-nivel/quadros/

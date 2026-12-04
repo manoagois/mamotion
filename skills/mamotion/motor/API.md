@@ -6,7 +6,7 @@ Referência técnica do motor da skill (para o Claude, não para a pessoa). A co
 ## O projeto da pessoa
 
 ```
-human-output/motion-design/<slug>/
+mamotion-output/motion-design/<slug>/
   motion.json          o roteiro: cenas em ordem, durações, quadros-chave, batidas, transições
   briefing.md          pedido, referências lidas, decisões, rodadas
   marca/tokens.css     cores, fontes (@font-face local), raios — da PESSOA; fontes/ ativos/ marca.md

@@ -2,11 +2,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="Human Motion Design" src="assets/banner-light.svg" width="100%">
+    <img alt="Mamotion" src="assets/banner-light.svg" width="100%">
   </picture>
 </p>
 
-# Human Motion Design
+# Mamotion
+
+**Motion de marca desenhado em código.**
 
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0F7B5F)](LICENSE)
 ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Claude%20Code-0B1412)
@@ -28,8 +30,8 @@ O design das telas deixa o motion bonito. A dinâmica (como uma tela vira a outr
 <summary><strong>Claude Code</strong> (plugin)</summary>
 
 ```text
-/plugin marketplace add manoagois/human-motion-design
-/plugin install human-motion-design@human-motion-design
+/plugin marketplace add manoagois/mamotion
+/plugin install mamotion@mamotion
 ```
 
 </details>
@@ -38,11 +40,11 @@ O design das telas deixa o motion bonito. A dinâmica (como uma tela vira a outr
 <summary><strong>Claude Code</strong> (copiando a pasta)</summary>
 
 ```bash
-git clone https://github.com/manoagois/human-motion-design.git
-ln -s "$PWD/human-motion-design/skills/human-motion-design" ~/.claude/skills/human-motion-design
+git clone https://github.com/manoagois/mamotion.git
+ln -s "$PWD/mamotion/skills/mamotion" ~/.claude/skills/mamotion
 ```
 
-No Windows, copie `skills/human-motion-design` para `%USERPROFILE%\.claude\skills\`.
+No Windows, copie `skills/mamotion` para `%USERPROFILE%\.claude\skills\`.
 
 </details>
 
@@ -50,8 +52,8 @@ No Windows, copie `skills/human-motion-design` para `%USERPROFILE%\.claude\skill
 <summary><strong>Codex</strong></summary>
 
 ```bash
-git clone https://github.com/manoagois/human-motion-design.git
-ln -s "$PWD/human-motion-design/skills/human-motion-design" ~/.codex/skills/human-motion-design
+git clone https://github.com/manoagois/mamotion.git
+ln -s "$PWD/mamotion/skills/mamotion" ~/.codex/skills/mamotion
 ```
 
 </details>
@@ -122,7 +124,7 @@ Serve como referência de design: a logo (SVG de preferência), o design system 
 
 ## Onde ficam os arquivos
 
-Na pasta onde você abriu o Claude Code, em `human-output/motion-design/<projeto>/`:
+Na pasta onde você abriu o Claude Code, em `mamotion-output/motion-design/<projeto>/`:
 
 - `storyboard/index.html`: o storyboard
 - `previa.html`: a página de entrega
@@ -132,7 +134,7 @@ Na pasta onde você abriu o Claude Code, em `human-output/motion-design/<projeto
 
 ```
 .claude-plugin/              manifesto do plugin e do marketplace
-skills/human-motion-design/
+skills/mamotion/
   SKILL.md                   o fluxo e as regras de gosto
   referencias/               método, storyboard, movimento, dinâmicas, técnicas, marca, formatos, qualidade, entrega
   motor/                     o motor: tempo, câmera, tipografia, transições, player

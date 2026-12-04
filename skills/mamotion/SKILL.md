@@ -1,9 +1,9 @@
 ---
-name: human-motion-design
-description: Human Motion Design. Faz motion de marca desenhado e animado em código (tipografia, logo, mockups, imagens da pessoa, câmera e transições) a partir de uma referência e de uma ideia. Primeiro monta um storyboard rebuscado, cartela por cartela, que a pessoa refina até aprovar; depois anima em 16:9, 9:16 ou nos dois e entrega MP4 com uma página de prévia e downloads. Use sempre que alguém pedir motion, motion design, motion de marca, vinheta, abertura, cartela de logo animada, cartelas animadas, filme cartelado, animação de lançamento, vídeo animado de texto e imagens, motion de app ou produto com mockup, ou trouxer um vídeo de motion dizendo "quero algo assim". Não gera vídeo por IA, quem desenha e anima é você.
+name: mamotion
+description: Mamotion. Faz motion de marca desenhado e animado em código (tipografia, logo, mockups, imagens da pessoa, câmera e transições) a partir de uma referência e de uma ideia. Primeiro monta um storyboard rebuscado, cartela por cartela, que a pessoa refina até aprovar; depois anima em 16:9, 9:16 ou nos dois e entrega MP4 com uma página de prévia e downloads. Use sempre que alguém pedir motion, motion design, motion de marca, vinheta, abertura, cartela de logo animada, cartelas animadas, filme cartelado, animação de lançamento, vídeo animado de texto e imagens, motion de app ou produto com mockup, ou trouxer um vídeo de motion dizendo "quero algo assim". Não gera vídeo por IA, quem desenha e anima é você.
 ---
 
-# Human Motion Design
+# Mamotion
 
 A pessoa traz **uma referência e uma ideia** (um texto, uma frase, o que ela quer dizer) e, se
 quiser, imagens, a logo, o design system dela, um site, um repositório cheio de assets ou um vídeo
@@ -66,7 +66,7 @@ O que faz o motion ficar bom está nos guias de `referencias/`. Leia `metodo.md`
 ## Onde as coisas moram
 
 - `<skill>` é a pasta desta skill (a pasta base que o Claude Code mostra ao carregá-la).
-- `<projeto>` é `human-output/motion-design/<slug>/` **na pasta atual da pessoa**. Rode os comandos
+- `<projeto>` é `mamotion-output/motion-design/<slug>/` **na pasta atual da pessoa**. Rode os comandos
   a partir da pasta atual dela. Nada da pessoa é gravado dentro da skill, e nada da skill vai para a
   entrega dela além do motor embutido no filme.
 
@@ -107,7 +107,7 @@ Leia cada referência **de verdade**, não pelo nome do arquivo:
   `--zoom` nas entradas que importam). Link de rede social: peça o arquivo. Ver
   `analise-de-referencia.md`.
 - **Design system, site, Figma, repositório, logo, imagens**: ver `marca.md`. Repositório Git por
-  link: `git clone --depth 1 <link> human-output/motion-design/.repos/<nome>` e passe a pasta no
+  link: `git clone --depth 1 <link> mamotion-output/motion-design/.repos/<nome>` e passe a pasta no
   `--assets`. Olhe os logos, as fontes, as cores e as imagens que vierem.
 
 Crie o projeto (todas as opções são opcionais, menos o título). Cada cena é `id:tipo`, com o tipo

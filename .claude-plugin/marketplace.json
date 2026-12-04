@@ -1,11 +1,11 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "human-motion-design",
+  "name": "mamotion",
   "description": "Motion de marca desenhado e animado em código, com storyboard antes de animar.",
   "owner": { "name": "manoagois" },
   "plugins": [
     {
-      "name": "human-motion-design",
+      "name": "mamotion",
       "description": "Storyboard cartela por cartela e motion de marca em MP4 16:9 e 9:16.",
       "source": "./",
       "category": "design",

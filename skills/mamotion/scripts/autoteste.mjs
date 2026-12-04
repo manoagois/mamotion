@@ -32,7 +32,7 @@ const ok = (cond, txt) => {
 };
 
 /* ─── projeto mínimo do motor ─── */
-const P = path.join(base, 'human-output', 'motion-design', 'motor');
+const P = path.join(base, 'mamotion-output', 'motion-design', 'motor');
 for (const d of ['cenas', 'marca', 'midia', 'referencias']) mkdirSync(path.join(P, d), { recursive: true });
 writeFileSync(path.join(P, 'marca', 'tokens.css'), ':root{--fundo:#101010;--texto:#f0f0f0;--texto-suave:#999;--destaque:#ff8800;--destaque-grad:linear-gradient(90deg,#ff8800,#ffaa00);--luz-1:#ff8800;--luz-2:#222;--luz-3:#444;--fonte-titulo:sans-serif;--fonte-texto:sans-serif;}');
 writeFileSync(path.join(P, 'cenas', 'a.js'), `Motion.cena('a', {

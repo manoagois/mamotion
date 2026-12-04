@@ -19,7 +19,7 @@
  *
  * Uso:
  *   node analisar-referencia.mjs <video> [opções]
- *     --saida <pasta>        onde gravar (padrão: human-output/motion-design/referencias/<nome>)
+ *     --saida <pasta>        onde gravar (padrão: mamotion-output/motion-design/referencias/<nome>)
  *     --inicio <s>           analisar a partir deste tempo (aceita 12,5 ou 0:12.5)
  *     --fim <s>              analisar até este tempo
  *     --tira-fps <n>         quadros por segundo nas tiras densas (padrão 10)
@@ -110,7 +110,7 @@ Leitura quadro a quadro de um vídeo de referência de motion.
 
   node analisar-referencia.mjs <video> [opções]
 
-  --saida <pasta>        onde gravar (padrão: human-output/motion-design/referencias/<nome>)
+  --saida <pasta>        onde gravar (padrão: mamotion-output/motion-design/referencias/<nome>)
   --inicio <s>           analisar a partir deste tempo (12,5 ou 0:12.5)
   --fim <s>              analisar até este tempo
   --tira-fps <n>         quadros por segundo nas tiras densas (padrão 10)
@@ -2597,7 +2597,7 @@ async function main() {
   if (dur > 180 && fps > 30) { fps = 30; fpsTexto = '30'; console.log('  referência longa: lendo a 30 qps.'); }
   if (dur > 600 && !op.forcar) erro('Referência com mais de 10 minutos. Escolha o trecho que interessa com --inicio e --fim (ou use --forcar).');
   const jan = { inicio, dur, fps, fpsTexto };
-  const saida = path.resolve(op.saida || path.join('human-output', 'motion-design', 'referencias', slug(path.parse(op.video).name)));
+  const saida = path.resolve(op.saida || path.join('mamotion-output', 'motion-design', 'referencias', slug(path.parse(op.video).name)));
   fs.mkdirSync(saida, { recursive: true });
   for (const sub of ['planos', 'transicoes', 'cortes', 'zoom']) {
     const d = path.join(saida, sub);

@@ -90,8 +90,8 @@ os arquivos.
 ### Repositório Git cheio de assets
 
 ```bash
-git clone --depth 1 <link> human-output/motion-design/.repos/<nome>     # se veio por link
-node <skill>/scripts/novo-projeto.mjs --titulo "…" --assets human-output/motion-design/.repos/<nome>
+git clone --depth 1 <link> mamotion-output/motion-design/.repos/<nome>     # se veio por link
+node <skill>/scripts/novo-projeto.mjs --titulo "…" --assets mamotion-output/motion-design/.repos/<nome>
 ```
 
 O `--assets` varre a pasta (ignora `node_modules`, `.git`, `dist`, `build`) e separa: fontes →

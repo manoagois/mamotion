@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * novo-projeto.mjs — cria o projeto de motion da pessoa em human-output/motion-design/<slug>/,
+ * novo-projeto.mjs — cria o projeto de motion da pessoa em mamotion-output/motion-design/<slug>/,
  * na pasta atual (nunca dentro da skill).
  *
  *   node scripts/novo-projeto.mjs --titulo "Lançamento do app" \
@@ -24,7 +24,7 @@
  *   --midia <arquivo|pasta> fotos e vídeos que podem aparecer no filme → midia/
  *   --assets <pasta>        repositório/pasta cheia de assets: separa fontes, logos, imagens e vídeos
  *   --referencia <video>    vídeo de referência (anotado no projeto; leia com analisar-referencia.mjs)
- *   --pasta <base>          onde criar human-output/ (padrão: a pasta atual)
+ *   --pasta <base>          onde criar mamotion-output/ (padrão: a pasta atual)
  *   --forcar                completa um projeto que já existe sem apagar nada
  */
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
@@ -71,7 +71,7 @@ if (base.startsWith(RAIZ_SKILL + path.sep) || base === RAIZ_SKILL) {
   console.error('O projeto não pode morar dentro da pasta da skill. Rode na pasta de trabalho da pessoa.');
   process.exit(1);
 }
-const P = path.join(base, 'human-output', 'motion-design', slug);
+const P = path.join(base, 'mamotion-output', 'motion-design', slug);
 if (existsSync(path.join(P, 'motion.json')) && !op.forcar) {
   console.error(`Já existe um projeto em ${P}. Use outro --slug ou --forcar para completar sem apagar.`);
   process.exit(1);
@@ -196,7 +196,7 @@ function classificar(arq, { logo = false } = {}) {
 }
 function varrer(pasta, opts = {}) {
   let n = 0;
-  const pular = /^(node_modules|\.git|dist|build|\.next|\.cache|coverage|vendor|human-output)$/;
+  const pular = /^(node_modules|\.git|dist|build|\.next|\.cache|coverage|vendor|mamotion-output)$/;
   const andar = (d, prof) => {
     if (prof > 8 || n > 600) return;
     for (const nome of readdirSync(d)) {

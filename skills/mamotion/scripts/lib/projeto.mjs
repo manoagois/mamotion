@@ -1,5 +1,5 @@
 /* projeto.mjs — ler, validar e calcular a linha do tempo de um projeto de motion.
-   Um projeto é a pasta human-output/motion-design/<slug>/ com motion.json, marca/, midia/, cenas/. */
+   Um projeto é a pasta mamotion-output/motion-design/<slug>/ com motion.json, marca/, midia/, cenas/. */
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -51,14 +51,14 @@ export function catalogo() {
 export function resolverProjeto(arg) {
   const tentar = (p) => (p && existsSync(path.join(p, 'motion.json')) ? path.resolve(p) : null);
   if (arg) {
-    const direto = tentar(arg) || tentar(path.join(process.cwd(), 'human-output', 'motion-design', arg));
+    const direto = tentar(arg) || tentar(path.join(process.cwd(), 'mamotion-output', 'motion-design', arg));
     if (direto) return direto;
     if (existsSync(arg) && statSync(arg).isFile() && path.basename(arg) === 'motion.json') return path.dirname(path.resolve(arg));
-    throw new Error(`Não achei o projeto "${arg}" (procurei a pasta e human-output/motion-design/${arg}/ com motion.json).`);
+    throw new Error(`Não achei o projeto "${arg}" (procurei a pasta e mamotion-output/motion-design/${arg}/ com motion.json).`);
   }
   const aqui = tentar(process.cwd());
   if (aqui) return aqui;
-  const base = path.join(process.cwd(), 'human-output', 'motion-design');
+  const base = path.join(process.cwd(), 'mamotion-output', 'motion-design');
   const lista = existsSync(base) ? readdirSync(base).filter((d) => tentar(path.join(base, d))) : [];
   if (lista.length === 1) return path.join(base, lista[0]);
   if (!lista.length) throw new Error('Nenhum projeto aqui. Crie um com: node <skill>/scripts/novo-projeto.mjs --titulo "…"');

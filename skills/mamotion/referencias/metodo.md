@@ -171,7 +171,7 @@ Quando o pedido é (ou termina em) uma cartela de logo e a pessoa quer "uma entr
 ## A pasta do projeto
 
 ```
-human-output/motion-design/<slug>/
+mamotion-output/motion-design/<slug>/
   motion.json          o roteiro: cenas, durações, quadros-chave, batidas, transições, linguagem
   briefing.md          o pedido, as referências lidas, a marca, as decisões, as rodadas, "mantenha"
   marca/               tokens.css, fontes/, ativos/ (logo, símbolos), marca.md, leitura/

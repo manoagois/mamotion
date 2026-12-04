@@ -27,7 +27,7 @@ const ok = (nome, detalhe) => itens.push({ nome, ok: true, detalhe });
 const falta = (nome, detalhe, comandos, obrigatorio = true) => itens.push({ nome, ok: false, detalhe, comandos, obrigatorio });
 const log = (...a) => !op.json && console.log(...a);
 
-log(`\nHuman Motion Design · checando a máquina (${SISTEMA})\n`);
+log(`\nMamotion · checando a máquina (${SISTEMA})\n`);
 
 /* Node */
 const [maior, menor] = process.versions.node.split('.').map(Number);
