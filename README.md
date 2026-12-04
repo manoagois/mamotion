@@ -20,9 +20,9 @@ Você traz uma referência e uma ideia. O Claude desenha cada tela em HTML e CSS
 
 O design das telas deixa o motion bonito. A dinâmica (como uma tela vira a outra, como a câmera mergulha, como as letras entram) é o que faz alguém lembrar dele. A skill trabalha as duas coisas.
 
-<p align="center"><img src="assets/exemplo.gif" alt="Quatro cenas de exemplo com a marca fictícia Atlas PRO" width="100%"></p>
+<p align="center"><img src="assets/demoreel.gif" alt="Demo reel: stories de Natal da Officina e de Natal e Ano Novo da Livetek" width="100%"></p>
 
-<p align="center"><sub>Exemplo com a marca fictícia Atlas PRO. Versão em vídeo: <a href="assets/exemplo.mp4">exemplo.mp4</a></sub></p>
+<p align="center"><sub>Stories animados que fiz em código com o Claude Code para a Officina e a Livetek. Em vídeo: <a href="assets/demoreel.mp4">demoreel.mp4</a>. As quatro cenas de exemplo da skill, com a marca fictícia Atlas PRO: <a href="assets/exemplo.mp4">exemplo.mp4</a>.</sub></p>
 
 ## Instalação (30 segundos)
 
